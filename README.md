@@ -32,7 +32,7 @@ Automate your Sixpence (Prev. OpenLayer) farming journey with ease 🚀
 1. **Clone This Repository**
 
 ```bash
-git clone https://github.com/DalleDai/Sixpence-Automation-Bot.git
+git clone https://github.com/DalleDaiHQ/Sixpence-Automation-Bot.git
 cd Sixpence-Automation-Bot
 ```
 
@@ -111,11 +111,11 @@ Support my work if this bot helped you ❤️
 ## 🙏 Contribute & Support
 
 * ⭐ Star the repo
-* 🧠 Suggest improvements via [Issues](https://github.com/DalleDai/Sixpence-Automation-Bot/issues)
+* 🧠 Suggest improvements via [Issues](https://github.com/DalleDaiHQ/Sixpence-Automation-Bot/issues)
 * 🛠️ PRs welcome!
 
 ---
 
-**Brought to you by [CryptoDai3](https://t.me/cryptodai3) X [YetiDAO](https://t.me/YetiDAO)**
+**Brought to you by [DalleDai](https://t.me/dalle_dai) X [YetiDAO](https://t.me/YetiDAO)**
 
 ---
